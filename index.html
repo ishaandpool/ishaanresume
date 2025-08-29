@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ishaan Sharma - Interactive Resume</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="splash-screen">
+        <h1 id="splash-text"></h1>
+    </div>
+    <header>
+        <h1 id="typed-name"></h1>
+        <p id="typed-contact"></p>
+        <nav id="main-nav">
+            <ul>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#leadership">Leadership & Activities</a></li>
+                <li><a href="#skills">Skills & Interests</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="education" class="resume-section">
+            <h2>Education</h2>
+            <div class="card">
+                <h3>Neuqua Valley High School <span class="date-text">(August 2022 - May 2026)</span></h3>
+                <p>Naperville, IL</p>
+                <p>35 ACT / 1480 SAT </p>
+                <p>Extracurricular involvement: Business Professionals of America, Student Council, Korean Cultural Club, Model United Nations, Astronomy Club, Computing Team, South Asian Student Association</p>
+                <p>AP Classes: AP Computer Science Principles, AP Computer Science A, AP Calculus AB, AP Language & Composition, AP Statistics, AP Psychology, AP Environmental Sciences, AP US Government, AP Comparative Government, AP Phsyics C: Mechanics, AP Physics C: Electricity & Magnetism, AP Biology, AP Calculus BC, AP Macroeconomics, AP Microeconomics, AP English Literature & Composition, AP Spanish Language & Culture</p>
+            </div>
+        </section>
+
+        <section id="experience" class="resume-section">
+            <h2>Experience</h2>
+            <div class="card">
+                <h3>Code Ninjas <span class="date-text">(June 2022 - Present)</span></h3>
+                <h4>Lead Sensei</h4>
+                <p>(Dec 2022 - Present)</p>
+                <ul>
+                    <li>Dedicated 1,000+ hours to teaching and mentoring 300+ students ages 6–14 in block-based coding, JavaScript, Lua, and C# in a hands-on, project-driven environment.</li>
+                    <li>Provided guidance and mentorship to junior staff, using clear and effective communication to foster a positive, collaborative, and high-performing team.</li>
+                    <li>Communicated regularly with students, parents, and community members from diverse backgrounds and age groups to discuss progress, provide feedback, and recommend personalized learning paths.</li>
+                    <li>Entrusted with one of only three center keys due to reliability, punctuality, and dedication, overseeing opening, closing, and day-to-day operations to maintain a safe, organized, and well-coordinated learning environment.</li>
+                    <li>Designed and implemented instructional strategies that enhanced student engagement and made complex coding concepts accessible to learners of all levels.</li>
+                </ul>
+            </div>
+            <div class="card">
+                <h3>Build-a-Biz <span class="date-text">(November 2024 - Present)</span></h3>
+                <h4>Program Coordinator</h4>
+                <ul>
+                    <li>Devoted 200+ volunteer hours to coordinating and delivering youth entrepreneurship programs through a student-led nonprofit.</li>
+                    <li>Organized and facilitated regular meetings, ensuring smooth program operations and strong collaboration among team members.</li>
+                    <li>Partnered with local schools and community programs to arrange presentations and expand organizational outreach.</li>
+                    <li>Designed and led interactive workshops teaching students the fundamentals of business, including entrepreneurship, supply and demand, and pricing strategies.</li>
+                    <li>Engaged with students from diverse backgrounds, using clear and accessible communication to make complex business concepts understandable and inspiring.</li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="leadership" class="resume-section">
+            <h2>Leadership & Activities</h2>
+            <div class="card">
+                <h3>Power Up Project <span class="date-text">(August 2023 - Present)</span></h3>
+                <h4>Co-President</h4>
+                <p>(Dec 2023 - Present)</p>
+                <ul>
+                    <li>Oversaw the refurbishment of donated technology, restoring and donating over $60,000 worth of laptops, desktops, and other devices for redistribution to underserved communities (YTD)</li>
+                    <li>Coordinated with donors and managed a tech intake workflow to ensure efficient refurbishment and data security</li>
+                    <li>Generated and distributed IRS-compliant tax credit receipts, helping incentivize community contributions</li>
+                    <li>Led outreach initiatives to expand donation networks and raise awareness through partnerships, local events, and online campaigns</li>
+                    <li>Dedicated 600+ volunteer hours to leading operations and expanding the reach of a student-led nonprofit addressing the digital divide.</li>
+                </ul>
+            </div>
+            <div class="card">
+                <h3>Toastmasters International: TED-Partnered Club <span class="date-text-leadership">(December 2018 – December 2024)</span></h3>
+                <h4>Member & Club President</h4>
+                <p>(August 2022 - December 2024)</p>
+                <ul>
+                    <li>Active member for 6 years in a Toastmasters club partnered with TED, focused on public speaking, leadership, and personal development</li>
+                    <li>Served 2 years as Club President, overseeing club operations, member engagement, and meeting execution</li>
+                    <li>Organized and scheduled regular meetings; developed agendas tailored to speech projects, workshops, and member goals</li>
+                    <li>Delivered speeches and evaluations in a structured, growth-oriented environment, advancing through multiple Toastmasters pathways</li>
+                    <li>Facilitated a collaborative and inclusive space for members to build confidence and communication skills</li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="skills" class="resume-section">
+            <h2>Skills & Interests</h2>
+            <div class="card">
+                <h3>Technical</h3>
+                <div id="skills-container">
+                    <!-- Skill bars will be dynamically added here -->
+                </div>
+                <h3>Languages</h3>
+                <p>English, Hindi, Spanish</p>
+                <h3>Interests</h3>
+                <p>Reading, Volleyball, Travelling, Listening to music, Community service</p>
+            </div>
+        </section>
+    </main>
+
+    <div id="cursor-trail-container"></div>
+    <button id="dark-mode-toggle">Toggle Dark Mode</button>
+    <script src="script.js"></script>
+</body>
+</html>
